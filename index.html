@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Convertor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="box">
+      <h2>Currency Convertor</h2>
+      <div class="formGroup">
+        <input type="number" placeholder="Enter Amount" name="input" />
+      </div>
+      <div class="formSelectGroup">
+         <div class="mainGroup">
+             <p>From</p>
+          <div class="selectGroup">
+          <img id="fromFlag" src="" alt="" />
+          <select name="" id="fromSelect">
+          </select>
+        </div>
+         </div>
+
+        <img src="https://www.clipartmax.com/png/full/47-479164_reversible-reaction-symbol-word.png" alt="" />
+
+         <div class="mainGroup">
+             <p>To</p>
+          <div class="selectGroup">
+          <img id="toFlag" src="" alt="" />
+          <select name="" id="toSelect" >
+          </select>
+        </div>
+         </div>
+      </div>
+      <div class="formGroup">
+        <h4 class="msg"></h4>
+      </div>
+      <div class="formGroup">
+        <button>Get Exchange Rate</button>
+      </div>
+    </div>
+    <script src="./country.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

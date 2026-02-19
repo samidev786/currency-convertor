@@ -1,0 +1,156 @@
+/* --------------------------
+   General Reset & Fonts
+--------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* --------------------------
+   Main Box
+--------------------------- */
+.box {
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  width: 350px;
+  max-width: 90%;
+}
+
+.box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2575fc;
+}
+
+/* --------------------------
+   Form Groups
+--------------------------- */
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup input[type="number"] {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.formGroup input[type="text"]:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 8px rgba(37,117,252,0.3);
+}
+
+.formGroup button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2575fc;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.formGroup button:hover {
+  background-color: #6a11cb;
+}
+
+.msg {
+  text-align: center;
+  font-weight: bold;
+  font-size: 16px;
+  color: #444;
+}
+
+/* --------------------------
+   Select Groups
+--------------------------- */
+.formSelectGroup {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.mainGroup {
+  display: flex;
+  flex-direction: column;
+  width: 45%;
+}
+
+.mainGroup p {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #2575fc;
+}
+
+.selectGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 5px 10px;
+  background-color: #f9f9f9;
+}
+
+.selectGroup select {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.selectGroup img {
+  width: 32px;
+  height: 32px;
+  display: none;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* --------------------------
+   Swap Icon
+--------------------------- */
+.formSelectGroup img[src*="reversible-reaction"] {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  cursor: default;
+  margin-top: 18px;
+}
+
+/* --------------------------
+   Responsive
+--------------------------- */
+@media (max-width: 480px) {
+  .formSelectGroup {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  .mainGroup {
+    width: 100%;
+  }
+}
